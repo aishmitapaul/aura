@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AuraVision | AI-Powered Scene Narration</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>AuraVision</h1>
+    <p>Empowering the visually impaired with intelligent visual narration</p>
+  </header>
+
+  <main>
+    <div class="card glass">
+      <h2>Upload a Scene</h2>
+      <input type="file" id="imageInput" />
+      <img id="preview" alt="Preview" />
+      <button onclick="uploadAndDescribe()">🧠 Describe Scene</button>
+    </div>
+
+    <div class="card output glass">
+      <h2>Scene Description</h2>
+      <p id="description">Upload an image to begin narration.</p>
+      <button onclick="speakDescription()">🔊 Speak</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AuraVision | Built with ♥ using AI & Accessibility</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
+
